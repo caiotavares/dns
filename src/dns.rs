@@ -1,3 +1,3 @@
-struct DNS {
-    
-}
+struct Header {}
+
+struct DNS {}
